@@ -1,0 +1,6 @@
+{
+  "name": "ChileDAO-Gob",
+  "description": "Registro público de participación y poder de voto de ChileDAO.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
